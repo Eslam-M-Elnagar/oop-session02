@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# Program\\oop-session02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|e:\\c# program\\oop-session02\\oop-session02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|solutionrelative:oop-session02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|e:\\c# program\\oop-session02\\oop-session02\\models\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|solutionrelative:oop-session02\\models\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|e:\\c# program\\oop-session02\\oop-session02\\models\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|solutionrelative:oop-session02\\models\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|e:\\c# program\\oop-session02\\oop-session02\\models\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|solutionrelative:oop-session02\\models\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|e:\\c# program\\oop-session02\\oop-session02\\models\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|solutionrelative:oop-session02\\models\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|e:\\c# program\\oop-session02\\oop-session02\\models\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|solutionrelative:oop-session02\\models\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|e:\\c# program\\oop-session02\\oop-session02\\models\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{568969C6-1861-62F1-D7D6-AE73A7F943D1}|oop-session02\\oop-session02.csproj|solutionrelative:oop-session02\\models\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StandardShipment.cs",
+              "DocumentMoniker": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\StandardShipment.cs",
+              "RelativeDocumentMoniker": "oop-session02\\Models\\StandardShipment.cs",
+              "ToolTip": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\StandardShipment.cs*",
+              "RelativeToolTip": "oop-session02\\Models\\StandardShipment.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T11:14:59.389Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\Shipment.cs",
+              "RelativeDocumentMoniker": "oop-session02\\Models\\Shipment.cs",
+              "ToolTip": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\Shipment.cs*",
+              "RelativeToolTip": "oop-session02\\Models\\Shipment.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T11:14:37.412Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InternationalShipment.cs",
+              "DocumentMoniker": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\InternationalShipment.cs",
+              "RelativeDocumentMoniker": "oop-session02\\Models\\InternationalShipment.cs",
+              "ToolTip": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\InternationalShipment.cs*",
+              "RelativeToolTip": "oop-session02\\Models\\InternationalShipment.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T11:13:53.694Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExpressShipment.cs",
+              "DocumentMoniker": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\ExpressShipment.cs",
+              "RelativeDocumentMoniker": "oop-session02\\Models\\ExpressShipment.cs",
+              "ToolTip": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\ExpressShipment.cs*",
+              "RelativeToolTip": "oop-session02\\Models\\ExpressShipment.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T11:13:20.447Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "oop-session02\\Models\\DeliveryCenter.cs",
+              "ToolTip": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\DeliveryCenter.cs*",
+              "RelativeToolTip": "oop-session02\\Models\\DeliveryCenter.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T11:12:11.262Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "oop-session02\\Models\\DeliveryAddress.cs",
+              "ToolTip": "E:\\C# Program\\oop-session02\\oop-session02\\Models\\DeliveryAddress.cs*",
+              "RelativeToolTip": "oop-session02\\Models\\DeliveryAddress.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T11:11:10.332Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# Program\\oop-session02\\oop-session02\\Program.cs",
+              "RelativeDocumentMoniker": "oop-session02\\Program.cs",
+              "ToolTip": "E:\\C# Program\\oop-session02\\oop-session02\\Program.cs*",
+              "RelativeToolTip": "oop-session02\\Program.cs*",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:52:58.896Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
